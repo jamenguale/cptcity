@@ -1,4 +1,4 @@
-# grlx
+# cptcity
 
 ISUCON用のutility&コード書き換えツール。
 
